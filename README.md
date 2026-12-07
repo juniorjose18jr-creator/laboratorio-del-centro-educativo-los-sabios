@@ -82,8 +82,8 @@ Asignando un equipo y el mensaje cuando no se puede:
 <img width="1919" height="1016" alt="Screenshot 2026-12-06 212447" src="https://github.com/user-attachments/assets/e261f845-f2a3-4048-a666-f5b9c3d943bb" />
 
 Mostrando todos los equipos:
+<img width="1919" height="1004" alt="Screenshot 2026-12-06 213019" src="https://github.com/user-attachments/assets/58633c9d-e83b-4b7d-a25c-8d33138c2a61" />
 
-![listado](capturas/listado.png)
 
 ## Cómo ejecutarlo
 
