@@ -2,8 +2,8 @@
 
 Actividad: Lista de objetos en C++
 Asignatura: Introducción a la programación
-Estudiante: [Junior ivon jose jean]
-Matrícula: [2026-1655]
+Estudiante: Junior Ivon Jose Jean
+Matrícula: 2026-1655
 
 ## Descripción del caso
 
