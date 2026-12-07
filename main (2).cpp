@@ -1,14 +1,3 @@
-/*
- * Actividad: Lista de objetos en C++
- * Caso practico: Laboratorio de informatica del Centro Educativo Los Sabios
- *
- * Programa de consola que registra las computadoras del laboratorio y
- * controla su uso para no asignar equipos ocupados o danados.
- *
- * Conceptos aplicados: clase, objetos, atributos privados, constructor,
- * metodos get/set, encapsulamiento y vector<Computadora>.
- */
-
 #include <iostream>
 #include <string>
 #include <vector>
